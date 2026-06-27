@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.sqlite3
+
+# Entorno
+.env
+venv/
+.venv/
+
+# Estáticos recolectados (se generan en cada deploy)
+staticfiles/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
